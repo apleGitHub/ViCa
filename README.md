@@ -84,8 +84,7 @@ use lotte's phonemizer: [[link]](https://github.com/lottev1991/DiffSingerVietTem
 
 | ipa | phoneme | example                                     | non-viet. approximation           |
 | --- | :-----: | ------------------------------------------- | --------------------------------- |
-| k̟̚   | CH      | cá**ch**                                    | te**ch**nical                     |
-| k̚   | K       | á**c**, họ**c**                             | pi**ck**                          |
+| k̚   | K       | á**c**, họ**c**, cá**ch**                   | pi**ck**, te**ch**nical           |
 | ɲ   | NH      | bì**nh**                                    | o**ni**on                         |
 | ŋ   | NG      | trứ**ng**, chú**ng**                        | lo**ng**                          |
 | n   | N       | ba**n**, mì**n**, bê**n**, bố**n**, bú**n** | pi**n**, he**n**, pe**n**         |
